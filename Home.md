@@ -1,4 +1,4 @@
-Welcome to the threecities wiki
+Use the links for the three images below and save them in the res then drawable folder under London.jpg, hong_kong.jpg and bangkok.jpg
 
 ![London image](https://drive.google.com/file/d/0B-IJKL264L-JbS05MjN0MUJIbm8/view?usp=sharing)
 ![Hong Kong image](https://drive.google.com/file/d/0B-IJKL264L-JRG9QWXJ2ZGxIVzA/view?usp=sharing)
