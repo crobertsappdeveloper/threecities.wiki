@@ -1,6 +1,7 @@
 Use the links for the three images below and save them in the drawable folder under res
 
-The filenames should be: London.jpg, hong_kong.jpg and bangkok.jpg
+The filenames should be: London.jpg, hong_kong.jpg and bangkok.jpg   
+
 
 London image:   
 
